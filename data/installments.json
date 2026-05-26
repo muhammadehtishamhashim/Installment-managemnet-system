@@ -1,0 +1,57 @@
+[
+  {
+    "id": "INV-2023-001",
+    "customer": "Ahmad Raza",
+    "phone": "0300-1234567",
+    "device": "iPhone 14 Pro Max",
+    "totalAmount": 350000,
+    "paidAmount": 150000,
+    "remainingAmount": 200000,
+    "status": "On Track",
+    "nextDueDate": "2026-06-05"
+  },
+  {
+    "id": "INV-2023-045",
+    "customer": "Zain Ali",
+    "phone": "0333-9876543",
+    "device": "Samsung S23",
+    "totalAmount": 220000,
+    "paidAmount": 180000,
+    "remainingAmount": 40000,
+    "status": "Overdue",
+    "nextDueDate": "2026-05-20"
+  },
+  {
+    "id": "INV-2023-089",
+    "customer": "Fatima Noor",
+    "phone": "0321-4567890",
+    "device": "Oppo F21 Pro",
+    "totalAmount": 85000,
+    "paidAmount": 85000,
+    "remainingAmount": 0,
+    "status": "Completed",
+    "nextDueDate": "-"
+  },
+  {
+    "id": "INV-2023-102",
+    "customer": "Usman Tariq",
+    "phone": "0312-3456789",
+    "device": "Vivo V27e",
+    "totalAmount": 95000,
+    "paidAmount": 25000,
+    "remainingAmount": 70000,
+    "status": "On Track",
+    "nextDueDate": "2026-06-10"
+  },
+  {
+    "id": "INV-2023-115",
+    "customer": "Kamran Shah",
+    "phone": "0345-6789012",
+    "device": "Redmi Note 12",
+    "totalAmount": 65000,
+    "paidAmount": 15000,
+    "remainingAmount": 50000,
+    "status": "Pending",
+    "nextDueDate": "2026-05-28"
+  }
+]

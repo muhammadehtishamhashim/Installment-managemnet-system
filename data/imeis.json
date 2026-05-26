@@ -1,0 +1,65 @@
+[
+  {
+    "id": "IM-1007",
+    "imei": "324342432143223",
+    "model": "Samsung A30",
+    "customer": "lal rukh",
+    "status": "Blocked",
+    "risk": "High",
+    "lastPing": "Just now"
+  },
+  {
+    "id": "IM-1006",
+    "imei": "432432241441324",
+    "model": "Samsung A30",
+    "customer": "lal rukh",
+    "status": "Blocked",
+    "risk": "High",
+    "lastPing": "Just now"
+  },
+  {
+    "id": "IM-1001",
+    "imei": "352345678901234",
+    "model": "iPhone 13 Pro",
+    "customer": "Ahmad Raza",
+    "status": "Blocked",
+    "risk": "High",
+    "lastPing": "2 hours ago"
+  },
+  {
+    "id": "IM-1002",
+    "imei": "359876543210987",
+    "model": "Samsung S23",
+    "customer": "Zain Ali",
+    "status": "Blocked",
+    "risk": "High",
+    "lastPing": "1 day ago"
+  },
+  {
+    "id": "IM-1003",
+    "imei": "354567890123456",
+    "model": "Oppo F21 Pro",
+    "customer": "Fatima Noor",
+    "status": "Active",
+    "risk": "Low",
+    "lastPing": "5 days ago"
+  },
+  {
+    "id": "IM-1004",
+    "imei": "351234567890123",
+    "model": "Vivo V27e",
+    "customer": "Usman Tariq",
+    "status": "Active",
+    "risk": "Low",
+    "lastPing": "10 mins ago"
+  },
+  {
+    "id": "IM-1005",
+    "imei": "358765432109876",
+    "model": "Redmi Note 12",
+    "customer": "Kamran Shah",
+    "status": "Pending Block",
+    "risk": "High",
+    "lastPing": "1 hour ago"
+  }
+]

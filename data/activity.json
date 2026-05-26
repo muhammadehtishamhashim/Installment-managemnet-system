@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "action": "System Started",
+    "details": "InstaManage prototype initialized.",
+    "time": "Just now",
+    "type": "info"
+  },
+  {
+    "id": 1779798266516,
+    "action": "IMEI Blocked",
+    "details": "Device 352345678901234 blocked (Ahmad Raza)",
+    "time": "Just now",
+    "type": "danger"
+  },
+  {
+    "id": 1779798295054,
+    "action": "New Device Added",
+    "details": "Added Samsung A30 for lal rukh (432432241441324)",
+    "time": "Just now",
+    "type": "info"
+  },
+  {
+    "id": 1779798628464,
+    "action": "IMEI Blocked",
+    "details": "Device 432432241441324 blocked (lal rukh)",
+    "time": "Just now",
+    "type": "danger"
+  },
+  {
+    "id": 1779798630266,
+    "action": "IMEI Blocked",
+    "details": "Device 359876543210987 blocked (Zain Ali)",
+    "time": "Just now",
+    "type": "danger"
+  },
+  {
+    "id": 1779798945218,
+    "action": "New Device Added",
+    "details": "Added Samsung A30 for lal rukh (324342432143223)",
+    "time": "Just now",
+    "type": "info"
+  },
+  {
+    "id": 1779798953459,
+    "action": "IMEI Blocked",
+    "details": "Device 324342432143223 blocked (lal rukh)",
+    "time": "Just now",
+    "type": "danger"
+  }
+]
